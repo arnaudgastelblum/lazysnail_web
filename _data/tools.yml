@@ -21,12 +21,13 @@
   ai: true
 
 - name: Snipou
-  tagline: Capture, annotate and record your screen.
-  desc: Grab a region or a window, add numbered steps, arrows and blur, then paste it anywhere. It also records your screen and edits the video.
+  tagline: Capture, annotate, present and record your screen.
+  desc: Grab a region or a window, add numbered steps, arrows and blur, then paste it anywhere. Zoom and draw on your screen while you present, record it and edit the video.
   points:
     - "One hotkey: a region, a window, or just the table inside it."
     - Numbered steps, arrows and blur, then paste anywhere.
-    - Whiteboards with sixteen themes, clean or hand-drawn.
+    - Whiteboards with thirty-six themes, turned into slides in one click.
+    - Zoom and draw on your screen while you present, even in a Teams call.
     - Screen recordings and a video editor with animated intros and outros.
   kind: Windows
   url: /tools/snipou
